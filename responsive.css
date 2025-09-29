@@ -1,0 +1,40 @@
+/* Mobile navbar */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;   /* show only on mobile */
+  }
+
+  .nav-links {
+    display: none;    /* hide links by default */
+    width: 100%;
+  }
+
+  .nav-links.active {
+    display: block;   /* show when active */
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    background: white;
+  }
+
+  .search-bar {
+    width: 100%;
+    margin-top: 10px;
+    justify-content: center;
+  }
+}
+
+
+/* cards-responsiveness */
+
+@media (max-width: 768px) {
+  .cards-container {
+    justify-content: center;
+  }
+  .card {
+    max-width: 400px; /* card takes full width on mobile */
+  }
+}
